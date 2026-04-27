@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Produtos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Controle de Produtos</h1>
+
+    <input type="text" id="nome" placeholder="Nome do produto">
+    <input type="number" id="preco" placeholder="Preço">
+
+    <button onclick="adicionarProduto()">Adicionar</button>
+
+    <h3>Lista de Produtos</h3>
+    <ul id="lista"></ul>
+
+    <h2 id="total">Total: R$ 0,00</h2>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
